@@ -25,4 +25,4 @@ Jeu de plateforme narratif en pixel art, développé avec **Rayane Taaroust** so
 
 ## Me retrouver
 
-[LinkedIn](https://www.linkedin.com/in/milo-lusseau) · [Instagram](https://www.instagram.com/milolusseau/) · [milo.lusseau4320@gmail.com](mailto:milo.lusseau4320@gmail.com) · Portfolio bientôt en ligne
+[Portfolio](https://milolusseau.com) · [LinkedIn](https://www.linkedin.com/in/milo-lusseau) · [Instagram](https://www.instagram.com/milolusseau/) · [milo.lusseau4320@gmail.com](mailto:milo.lusseau4320@gmail.com)
