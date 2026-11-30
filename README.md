@@ -14,7 +14,7 @@ Jeu de plateforme narratif en pixel art, développé avec **Rayane Taaroust** so
 - **Technique** : déplacements précis inspirés de *Celeste* (dash, escalade, coyote time), clavier et manettes (Xbox, PlayStation, Switch Pro), musique et voix générées de façon procédurale en code.
 - **Disponible** gratuitement pour Mac (Apple Silicon et Intel) et Windows (64 bits).
 
-[Jouer à la démo](https://milo-lusseau.github.io/noct/) · [Voir le dépôt](https://github.com/Milo-lusseau/noct)
+[Jouer à la démo](https://milo-lusseau.github.io/noct/) · [Voir le dépôt](https://github.com/Milo-lusseau/noct) · [Page itch.io](https://milo-lusseau.itch.io/noct)
 
 ## Outils
 
@@ -25,4 +25,4 @@ Jeu de plateforme narratif en pixel art, développé avec **Rayane Taaroust** so
 
 ## Me retrouver
 
-[Portfolio](https://milolusseau.com) · [LinkedIn](https://www.linkedin.com/in/milo-lusseau) · [Instagram](https://www.instagram.com/milolusseau/) · [milo.lusseau4320@gmail.com](mailto:milo.lusseau4320@gmail.com)
+[Portfolio](https://milolusseau.com) · [LinkedIn](https://www.linkedin.com/in/milo-lusseau) · [itch.io](https://milo-lusseau.itch.io) · [Instagram](https://www.instagram.com/milolusseau/) · [milo.lusseau4320@gmail.com](mailto:milo.lusseau4320@gmail.com)
